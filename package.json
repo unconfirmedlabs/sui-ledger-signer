@@ -1,0 +1,38 @@
+{
+  "name": "sui-ledger-signer",
+  "version": "0.1.0",
+  "description": "Sign Sui transactions with a Ledger from any TypeScript CLI or tool",
+  "type": "module",
+  "module": "src/index.ts",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "example": "bun run examples/cli.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@mysten/ledger-signer": "^0.1.2",
+    "@mysten/ledgerjs-hw-app-sui": "^0.8.3"
+  },
+  "peerDependencies": {
+    "@ledgerhq/hw-transport": "^6",
+    "@mysten/sui": "^2.16",
+    "typescript": "^5"
+  },
+  "devDependencies": {
+    "@ledgerhq/hw-transport": "^6.35.2",
+    "@ledgerhq/hw-transport-node-hid": "^6.33.2",
+    "@mysten/sui": "^2.17.0",
+    "@types/bun": "latest"
+  }
+}
