@@ -1,5 +1,5 @@
 {
-  "name": "sui-ledger-signer",
+  "name": "@unconfirmed/sui-ledger-signer",
   "version": "0.1.0",
   "description": "Sign Sui transactions with a Ledger from any TypeScript CLI or tool",
   "license": "Apache-2.0",

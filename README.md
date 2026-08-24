@@ -1,4 +1,4 @@
-# sui-ledger-signer
+# @unconfirmed/sui-ledger-signer
 
 Sign Sui transactions with a **Ledger** hardware wallet from any TypeScript CLI
 or tool. Prompt the user, wait for the on-device signature, then execute.
@@ -14,7 +14,7 @@ execute workflow.
 ## Install
 
 ```bash
-bun add sui-ledger-signer @mysten/sui @ledgerhq/hw-transport
+bun add @unconfirmed/sui-ledger-signer @mysten/sui @ledgerhq/hw-transport
 # plus a transport for your environment, e.g. a CLI:
 bun add @ledgerhq/hw-transport-node-hid
 ```
@@ -29,7 +29,7 @@ WebHID, WebUSB, speculos, …), so the same code runs in a CLI or a browser.
 import TransportNodeHid from '@ledgerhq/hw-transport-node-hid';
 import { SuiGrpcClient } from '@mysten/sui/grpc';
 import { Transaction } from '@mysten/sui/transactions';
-import { ledgerExtension } from 'sui-ledger-signer';
+import { ledgerExtension } from '@unconfirmed/sui-ledger-signer';
 
 const client = new SuiGrpcClient({
   network: 'testnet',
@@ -78,7 +78,7 @@ client method:
 
 ```ts
 import TransportNodeHid from '@ledgerhq/hw-transport-node-hid';
-import { connectLedger, getLedgerSigner } from 'sui-ledger-signer';
+import { connectLedger, getLedgerSigner } from '@unconfirmed/sui-ledger-signer';
 
 const connection = await connectLedger({ transport: await TransportNodeHid.create() });
 const signer = await getLedgerSigner(connection, { client });

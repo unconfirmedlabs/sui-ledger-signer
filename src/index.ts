@@ -1,4 +1,4 @@
-// sui-ledger-signer — sign Sui transactions with a Ledger from any TypeScript tool.
+// @unconfirmed/sui-ledger-signer — sign Sui transactions with a Ledger from any TypeScript tool.
 //
 // Two layers, pick what fits:
 //   1. Standalone signer — `connectLedger` + `getLedgerSigner` give you a Sui
